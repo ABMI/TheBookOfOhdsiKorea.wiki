@@ -8,3 +8,7 @@
 - 기타 통일이 필요하다고 생각되는 용어들은 [issue](https://github.com/ohdsi-korea/TheBookOfOhdsiKorea/issues/23)란에 공유
 
 - 현재 [용어 list](https://github.com/ohdsi-korea/TheBookOfOhdsiKorea/wiki/%EC%9A%A9%EC%96%B4) 정리 중
+
+2. 띄어쓰기
+
+- 한글 이후의 괄호는 붙여쓸 것 (참조: [국립국어원](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=75385)
