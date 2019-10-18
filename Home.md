@@ -1,5 +1,7 @@
-번역 원칙
+The book of OHDSI Korea
 =========================================================
+
+# 번역 원칙
 
 1. 용어
 
@@ -12,3 +14,9 @@
 2. 띄어쓰기
 
 - 한글 이후의 괄호는 붙여쓸 것 (참조: [국립국어원](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=75385) )
+
+# 수정
+
+1. 수정 방법
+
+- 웹상 수정 : [YouTube 동영상](https://youtu.be/HAqLRwgEqZw) 참조
